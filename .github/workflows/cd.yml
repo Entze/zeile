@@ -123,7 +123,7 @@ jobs:
       # and format are inferred from the file names.
       - name: Publish packslip
         if: steps.guard.outputs.skip != 'true'
-        uses: jdx/packslip@9c99dc0dc4b5607684826dfbb1ffbb1cb27f2041 # v1.12.1
+        uses: jdx/packslip@0143771ed20a611e46ce3df90b8a60655a75af0b # v1.12.2
         with:
           artifacts: zeile-x86_64-linux-gnu zeile-x86_64-linux-musl
           bin: zeile
